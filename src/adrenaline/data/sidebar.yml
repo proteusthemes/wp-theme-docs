@@ -66,6 +66,8 @@ items:
       name: WooCommerce
     - link: breadcrumbs
       name: Breadcrumb NavXT
+    - link: portfolio
+      name: Activities (Portfolio)
     - link: so-widgets-bundle
       name: Google Maps API Key
   - link: footer

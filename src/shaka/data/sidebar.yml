@@ -67,6 +67,8 @@ items:
       name: WooCommerce
     - link: breadcrumbs
       name: Breadcrumb NavXT
+    - link: portfolio
+      name: Trips and Events (Portfolio)
     - link: so-widgets-bundle
       name: Google Maps API Key
   - link: footer
