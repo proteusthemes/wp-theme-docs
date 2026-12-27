@@ -30,6 +30,8 @@ items:
       name: Main Menu
     - link: navigation-widgets
       name: Navigation Widgets
+    - link: sticky-menu
+      name: Sticky Menu
   - link: pages
     name: Pages
     subitems:

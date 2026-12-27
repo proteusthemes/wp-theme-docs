@@ -17,11 +17,14 @@
 		The demo import adds the <strong>Book a visit</strong> form and places it on the Book a visit page. It sends each request to the email address in <strong>Settings &gt; General &gt; Administration Email Address</strong>. To send requests elsewhere, open <strong>Contact &gt; Contact Forms &gt; Book a visit</strong> and change <strong>To</strong> on the <strong>Mail</strong> tab.
 	</p>
 	<p>
+		The form sends you a request. It doesn't show open times or reserve a slot, so call or write back to confirm each visit. If you want clients to pick a time themselves, use a booking plugin and put its block or shortcode on the request card in place of the form.
+	</p>
+	<p>
 		To build a form yourself:
 	</p>
 	<ol>
 		<li>Go to <strong>Contact &gt; Add Contact Form</strong>, give the form a name and add the fields you need, such as your client's name, phone, email, pet's name and the reason for the visit.</li>
-		<li>On the <strong>Mail</strong> tab, set <strong>To</strong> to the address the requests should go to.</li>
+		<li>On the <strong>Mail</strong> tab, set <strong>To</strong> to the address the requests should go to. Add the tag of every field you added, such as <code>[your-phone]</code>, to the <strong>Message body</strong>. Contact Form 7 doesn't do it for you, and the email leaves out any field whose tag is missing.</li>
 		<li>Open your Book a visit page, select the request card and add a <strong>Contact Form 7</strong> block, then choose your form.</li>
 	</ol>
 	<div class="info">

@@ -52,7 +52,7 @@
 
 <h3 id="mobile-product-filter">Mobile Products Filter</h3>
 <p>
-	In order for the mobile product filter button to appear underneath the header area on WooCommerce products pages, you will need to wrap the <a href="#woocommerce-product-filter">products filter shortcode</a> in a div with a specific class: <code>mobile-filter</code>. Go to <kbd><kbd><samp>wp-admin</samp></kbd>&nbsp;→ <kbd><samp>Appearance</samp></kbd>&nbsp;→ <kbd><samp>Widgets</samp></kbd></kbd>, open the <b>Shop Sidebar</b> and place a Text widget into the sidebar. In the text widget, click on the <b>Text</b> tab and paste this code in it:
+	In order for the mobile product filter button to appear underneath the header area on WooCommerce products pages, you will need to wrap the <a href="#woocommerce-product-filter">products filter shortcode</a> in a div with a specific class: <code>mobile-filter</code>. Go to <kbd><kbd><samp>wp-admin</samp></kbd>&nbsp;→ <kbd><samp>Appearance</samp></kbd>&nbsp;→ <kbd><samp>Widgets</samp></kbd></kbd>, open the <b>Shop Sidebar</b> and place a Text widget into the sidebar. In the text widget, click on the <b>Code</b> tab (called <b>Text</b> in older WordPress versions) and paste this code in it:
 </p>
 
 <pre>&#x3C;div class=&#x22;mobile-filter&#x22;&#x3E;[searchandfilter id=&#x22;shop_sidebar&#x22;]&#x3C;/div&#x3E;</pre>
@@ -64,6 +64,10 @@
 <p>
 	The code should look like this:
 	<img class="aligncenter" src="images/products-filter-widget-setup.png" alt="Mobile products filter widget setup">
+</p>
+
+<p>
+	In the <b>Fab</b> skin, also turn on <b>Appearance &rarr; Customize &rarr; Shop (WooCommerce) &rarr; Product Catalog &rarr; Show product count and sorting menu?</b> and click <b>Publish</b>. Without it, Fab shows no filter button and the wrapped filter stays hidden on mobile.
 </p>
 
 <p>

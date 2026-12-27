@@ -32,23 +32,23 @@
 		<li>Go to the Contact Form 7 Plugin and create a new form</li>
 		<li>In the field <b>Form</b> paste the following code:
 <pre>&lt;div class=&quot;row-fluid&quot;&gt;
-&lt;p class=&quot;span6&quot;&gt;&lt;label&gt;First and last name&lt;span class=&quot;orange-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;&lt;br /&gt;
-    [text* your-name] &lt;/p&gt;
+&lt;p class=&quot;span6&quot;&gt;&lt;label for=&quot;cp1381-your-name&quot;&gt;First and last name&lt;span class=&quot;orange-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;&lt;br /&gt;
+    [text* your-name id:cp1381-your-name] &lt;/p&gt;
 
-&lt;p class=&quot;span6&quot;&gt;&lt;label&gt;Your Email&lt;span class=&quot;orange-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;&lt;br /&gt;
-    [email* your-email] &lt;/p&gt;
+&lt;p class=&quot;span6&quot;&gt;&lt;label for=&quot;cp1381-your-email&quot;&gt;Your Email&lt;span class=&quot;orange-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;&lt;br /&gt;
+    [email* your-email id:cp1381-your-email] &lt;/p&gt;
 &lt;/div&gt;
 
 &lt;div class=&quot;row-fluid&quot;&gt;
-&lt;p class=&quot;span6&quot;&gt;&lt;label&gt;Subject&lt;span class=&quot;orange-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;&lt;br /&gt;
-    [text* your-subject] &lt;/p&gt;
+&lt;p class=&quot;span6&quot;&gt;&lt;label for=&quot;cp1381-your-subject&quot;&gt;Subject&lt;span class=&quot;orange-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;&lt;br /&gt;
+    [text* your-subject id:cp1381-your-subject] &lt;/p&gt;
 
-&lt;p class=&quot;span6&quot;&gt;&lt;label&gt;Attach photo&lt;span class=&quot;orange-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;&lt;br /&gt;
-     [file file-239]&lt;/p&gt;
+&lt;p class=&quot;span6&quot;&gt;&lt;label for=&quot;cp1381-file-239&quot;&gt;Attach photo&lt;/label&gt;&lt;br /&gt;
+     [file file-239 id:cp1381-file-239]&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;&lt;label&gt;Description of a problem&lt;span class=&quot;orange-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;&lt;br /&gt;
-    [textarea* your-message x5] &lt;/p&gt;
+&lt;p&gt;&lt;label for=&quot;cp1381-your-message&quot;&gt;Description of a problem&lt;span class=&quot;orange-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;&lt;br /&gt;
+    [textarea* your-message id:cp1381-your-message x5] &lt;/p&gt;
 
 &lt;p&gt;[submit class:btn class:btn-warning &quot;Send Quote&quot;]&lt;/p&gt;</pre>
 		</li>
@@ -64,6 +64,7 @@ File: [file-239]
 --
 This e-mail was sent from a contact form on Mechanic</pre>
 		</li>
+		<li>In the field <b>File attachments</b>, below the message body, enter <code>[file-239]</code>. Without it, the email shows only the file name and the photo is not sent.</li>
 		<li>Do not forget to change the other fields, especially where to send the email too.</li>
 		<li>Copy the code (which will look like <code>[contact-form-7 id="1381" title="Widget on the front page"]</code>) and paste in the widget called <b>Custom Width Text For Home Page</b> and set the number of columns to <b>6</b></li>
 		<li>That's it!</li>

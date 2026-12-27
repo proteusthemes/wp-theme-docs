@@ -22,26 +22,26 @@
 <pre>&lt;div class=&quot;row&quot;&gt;
 
 &lt;div class=&quot;span3&quot;&gt;
-&lt;label&gt;First and Last Name&lt;span class=&quot;theme-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;
-[text* your-name class:span3]
+&lt;label for=&quot;cp1380-your-name&quot;&gt;First and Last Name&lt;span class=&quot;theme-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;
+[text* your-name id:cp1380-your-name class:span3]
 &lt;/div&gt;
 
 &lt;div class=&quot;span3&quot;&gt;
-&lt;label&gt;Phone Number&lt;/label&gt;
-[text your-phone class:span3]
+&lt;label for=&quot;cp1380-your-phone&quot;&gt;Phone Number&lt;/label&gt;
+[text your-phone id:cp1380-your-phone class:span3]
 &lt;/div&gt;
 
 &lt;div class=&quot;span3&quot;&gt;
-&lt;label&gt;E-mail address&lt;span class=&quot;theme-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;
-[text* your-email class:span3]
+&lt;label for=&quot;cp1380-your-email&quot;&gt;E-mail address&lt;span class=&quot;theme-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;
+[email* your-email id:cp1380-your-email class:span3]
 &lt;/div&gt;
 
 &lt;/div&gt;
 &lt;div class=&quot;row&quot;&gt;
 
 &lt;div class=&quot;span9&quot;&gt;
-&lt;label&gt;Your message&lt;span class=&quot;theme-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;
-[textarea* your-message x5 class:span9]
+&lt;label for=&quot;cp1380-your-message&quot;&gt;Your message&lt;span class=&quot;theme-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;
+[textarea* your-message id:cp1380-your-message x5 class:span9]
 &lt;/div&gt;
 
 &lt;/div&gt;
@@ -57,6 +57,9 @@ Phone: [your-phone]
 Message Body:
 [your-message]</pre>
 	<p>
+		This form has no subject field, so on the <b>Mail</b> tab change <b>Subject</b> to your own text, for example <code>Message from [your-name]</code>.
+	</p>
+	<p>
 		After that just place the plugin's shortcode to your contact us page.
 	</p>
 	<p>
@@ -68,31 +71,31 @@ Message Body:
 <pre>&lt;div class=&quot;row&quot;&gt;
 
 &lt;div class=&quot;span3&quot;&gt;
-&lt;label&gt;First and Last Name&lt;span class=&quot;theme-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;
-[text* your-name class:span3]
+&lt;label for=&quot;cp1491-your-name&quot;&gt;First and Last Name&lt;span class=&quot;theme-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;
+[text* your-name id:cp1491-your-name class:span3]
 &lt;/div&gt;
 
 &lt;div class=&quot;span3&quot;&gt;
-&lt;label&gt;Phone Number&lt;/label&gt;
-[text your-phone class:span3]
+&lt;label for=&quot;cp1491-your-phone&quot;&gt;Phone Number&lt;/label&gt;
+[text your-phone id:cp1491-your-phone class:span3]
 &lt;/div&gt;
 
 &lt;div class=&quot;span3&quot;&gt;
-&lt;label&gt;E-mail address&lt;span class=&quot;theme-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;
-[text* your-email class:span3]
+&lt;label for=&quot;cp1491-your-email&quot;&gt;E-mail address&lt;span class=&quot;theme-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;
+[email* your-email id:cp1491-your-email class:span3]
 &lt;/div&gt;
 
 &lt;div class=&quot;span3&quot;&gt;
-&lt;label&gt;Date&lt;span class=&quot;theme-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;
-[text* appointment-date class:add-datepicker] &lt;a class=&quot;add-datepicker-icon&quot; href=&quot;#&quot;&gt;&lt;span class=&quot;icon icons-calendar&quot;&gt;&lt;/span&gt;&lt;/a&gt;
+&lt;label for=&quot;cp1491-appointment-date&quot;&gt;Date&lt;span class=&quot;theme-clr&quot;&gt;*&lt;/span&gt;&lt;/label&gt;
+[text* appointment-date id:cp1491-appointment-date class:add-datepicker] &lt;a class=&quot;add-datepicker-icon&quot; href=&quot;#&quot;&gt;&lt;span class=&quot;icon icons-calendar&quot;&gt;&lt;/span&gt;&lt;/a&gt;
 &lt;/div&gt;
 
 &lt;/div&gt;
 &lt;div class=&quot;row&quot;&gt;
 
 &lt;div class=&quot;span9&quot;&gt;
-&lt;label&gt;Type here if you have some special requirements:&lt;/label&gt;
-[textarea* your-message x5 class:span9]
+&lt;label for=&quot;cp1491-your-message&quot;&gt;Type here if you have some special requirements:&lt;/label&gt;
+[textarea your-message id:cp1491-your-message x5 class:span9]
 &lt;/div&gt;
 
 &lt;/div&gt;
@@ -109,7 +112,13 @@ Date: [appointment-date]
 Message Body:
 [your-message]</pre>
 	<p>
+		This form has no subject field, so on the <b>Mail</b> tab change <b>Subject</b> to your own text, for example <code>Appointment request from [your-name]</code>.
+	</p>
+	<p>
 		After that just place the plugin's shortcode to your make an appointment page.
+	</p>
+	<p>
+		In both forms from the demo import, replace the <b>Subject</b> and <b>Message body</b> in the same way. Otherwise their emails leave out the phone number and the appointment date.
 	</p>
 
 	{# Twitter widget #}

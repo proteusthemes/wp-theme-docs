@@ -5,7 +5,7 @@
 {# Contact form 7 code example used in our demo page #}
 {% part "content-includes/plugins/contact-form-7-code" %}
 <p>
-	After that just place the plugin's shortcode to your contact us page.
+	Save the form, place its shortcode into your Contact Us page and send yourself a test message. Check that every field arrives: the email contains only the fields whose tags, such as <code>[your-name]</code>, are in the <strong>Message body</strong> on the form's <strong>Mail</strong> tab. <strong>To</strong> on the same tab is the address that receives the messages.
 </p>
 <p>
 	The same goes for <b>Make an Appointment</b> page. Here is the code from our demo:
@@ -24,3 +24,7 @@
       [submit class:btn class:btn-primary &#x22;SEND MESSAGE&#x22;]
     &#x3C;/div&#x3E;
 &#x3C;/div&#x3E;</pre>
+<p>
+  Then open the form's <strong>Mail</strong> tab and add this to the <strong>Message body</strong>. Contact Form 7 doesn't add it for you, and without it the email you receive leaves these details out:
+</p>
+<pre>Date: [your-date]</pre>

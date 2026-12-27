@@ -12,3 +12,13 @@
     [textarea your-message class:form-control placeholder &#x22;Message&#x22;][submit class:btn class:btn-primary &#x22;Send Message&#x22;]
   &#x3C;/div&#x3E;
 &#x3C;/div&#x3E;</pre>
+<p>
+  Then open the form's <strong>Mail</strong> tab and add this to the <strong>Message body</strong>. Contact Form 7 doesn't add it for you, and without it the email you receive leaves these details out:
+</p>
+<pre>Phone: [your-number]</pre>
+<p>
+  This form has no subject field, so also replace <code>[your-subject]</code> in the <strong>Subject</strong> with your own text, for example <code>Message from [your-name]</code>, and delete the <code>Subject: [your-subject]</code> line from the <strong>Message body</strong>.
+</p>
+<p>
+  The contact form in the Default and Jungle demos needs the same changes. <strong>Contact form 1</strong> in the Haven demo has no phone field and needs only the subject changes.
+</p>

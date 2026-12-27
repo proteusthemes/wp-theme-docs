@@ -32,6 +32,8 @@ items:
       name: Main Menu
     - link: featured-page-in-navigation
       name: Featured Page in Navigation
+    - link: sticky-menu
+      name: Sticky Menu
   - link: pages
     name: Pages
     subitems:

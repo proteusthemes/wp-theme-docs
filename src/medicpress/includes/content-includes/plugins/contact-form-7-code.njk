@@ -12,3 +12,13 @@
     [textarea your-message class:form-control placeholder &#x22;Message&#x22;][submit class:btn class:btn-secondary &#x22;Request a call&#x22;]
   &#x3C;/div&#x3E;
 &#x3C;/div&#x3E;</pre>
+<p>
+  Then open the form's <strong>Mail</strong> tab and add this to the <strong>Message body</strong>. Contact Form 7 doesn't add it for you, and without it the email you receive leaves these details out:
+</p>
+<pre>Phone: [your-phone]</pre>
+<p>
+  This form has no subject field, so also replace <code>[your-subject]</code> in the <strong>Subject</strong> with your own text, for example <code>Message from [your-name]</code>, and delete the <code>Subject: [your-subject]</code> line from the <strong>Message body</strong>.
+</p>
+<p>
+  The two forms from the demo import need the same changes with their own field names. In <strong>Contact Us</strong>, add <code>[your-number]</code> to the <strong>Message body</strong> and replace the subject as above. In <strong>Make an Appointment</strong>, add <code>[your-phone]</code>, <code>[date]</code> and <code>[department]</code>, and change <code>[your-subject]</code> to <code>[subject]</code> in the <strong>Subject</strong> and the <strong>Message body</strong>.
+</p>
