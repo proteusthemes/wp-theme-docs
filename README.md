@@ -18,6 +18,12 @@ The index files of the theme docs will be located in `/build/theme_name_goes_her
 
 While you are writing, `npm start` runs a development server that rebuilds and reloads the docs whenever you save a file.
 
+## Checking Demo Downloads
+
+Run `npm run check:downloads` after `npm run build`. The same check runs on pull requests. It reads the generated guides, flags promises of an account extras ZIP and fetches each distinct public demo download to check its format. It does not sign in to the shop or ThemeForest.
+
+Use the demo links from the released theme. If a link fails, direct buyers to support. Check the actual release package before naming a file or folder in a ThemeForest download.
+
 ## How it works
 
 All source files are in the `src` folder. In the `src` folder, there is a `master` folder, which contains a "default/boilerplate" documentation, from which you can then overwrite specific things in the single theme documentation. Single theme documentation overwrites are located in the `src/theme_name_goes_here` folders.

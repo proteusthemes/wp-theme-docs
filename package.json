@@ -15,10 +15,12 @@
   },
   "scripts": {
     "build": "rm -rf build && eleventy",
-    "start": "eleventy --serve"
+    "start": "eleventy --serve",
+    "check:downloads": "node scripts/check-downloads.js"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.6",
+    "htmlparser2": "^7.2.0",
     "js-yaml": "^4.1.0",
     "sass": "^1.93.2"
   }
