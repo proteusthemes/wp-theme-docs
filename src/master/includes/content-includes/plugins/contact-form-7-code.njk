@@ -21,3 +21,12 @@
     [submit class:btn class:btn-primary &#x22;SEND MESSAGE&#x22;]
   &#x3C;/div&#x3E;
 &#x3C;/div&#x3E;</pre>
+<p>
+  Then open the form's <strong>Mail</strong> tab and add this to the <strong>Message body</strong>. Contact Form 7 doesn't add it for you, and without it the email you receive leaves these details out:
+</p>
+<pre>Phone: [your-telephone]</pre>
+{% if theme.name == "bolts" %}
+<p>
+  In the contact form from the demo import, change <code>[text* name</code> to <code>[text* your-name</code> on the <strong>Form</strong> tab. Otherwise the email arrives without the visitor's name.
+</p>
+{% endif %}

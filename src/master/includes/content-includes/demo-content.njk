@@ -1,6 +1,6 @@
 <section>
 	<h2 id="demo-content">Demo Content</h2>
-	<p>Before importing, go to <strong>Appearance &gt; Install Plugins</strong> and install and activate <strong>One Click Demo Import</strong>, the other required plugins and the plugins used by your chosen demo, then complete <a href="#updates">theme registration</a>. The import skips demo content whose plugin isn't active, for example the contact forms without <strong>Contact Form 7</strong> and the shop products without <strong>WooCommerce</strong>.</p>
+	<p>Before importing, go to <strong>Appearance &gt; Install Plugins</strong> and install and activate <strong>One Click Demo Import</strong>, the other required plugins and the plugins used by your chosen demo, then complete <a href="#updates">theme registration</a>. The import skips demo content whose plugin isn't active, for example {% if theme.name == "adrenaline" %}the activities without <strong>Portfolio Post Type</strong>, {% elif theme.name == "shaka" %}the trips without <strong>Portfolio Post Type</strong>, {% endif %}the contact forms without <strong>Contact Form 7</strong> and the shop products without <strong>WooCommerce</strong>.</p>
 	<h3 id="one-click-demo-install">One Click Demo Install</h3>
 	<p>
 		You can import demo content from our demo site (with blurred licensed images) with a single click of a button. Go to <kbd><kbd><samp>Appearance</samp></kbd>&nbsp;→ <kbd><samp>Import Demo Data</samp></kbd></kbd> and click on the import button.

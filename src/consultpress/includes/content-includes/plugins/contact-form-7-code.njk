@@ -15,8 +15,21 @@
     [textarea your-message class:form-control placeholder &#x22;Message&#x22;][submit class:btn class:btn-secondary &#x22;Request a call&#x22;]
   &#x3C;/div&#x3E;
 &#x3C;/div&#x3E;</pre>
+<p>
+  Then open the form's <strong>Mail</strong> tab and add this to the <strong>Message body</strong>. Contact Form 7 doesn't add it for you, and without it the email you receive leaves these details out:
+</p>
+<pre>Phone: [your-phone]</pre>
+<p>
+  The contact form from the demo import needs the same change.
+</p>
 
 <p>
   And this is the Home page <b>Request a Call</b> contact form:
 </p>
 <pre>[text* your-name class:form-control placeholder &#x22;Your Name&#x22;][tel* your-phone class:form-control placeholder &#x22;Phone Number&#x22;][submit class:btn class:btn-secondary &#x22;Request a call&#x22;]</pre>
+<p>
+  This form has no email, subject or message field. On its <strong>Mail</strong> tab, set the <strong>Subject</strong> to <code>Call request</code>, clear <strong>Additional headers</strong> and use this <strong>Message body</strong>. The imported demo form already sends the phone number.
+</p>
+<pre>From: [your-name]
+
+Please call me on [your-phone].</pre>

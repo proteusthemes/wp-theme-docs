@@ -1,3 +1,6 @@
 <p>
 	{{ theme.themename }} needs PHP {{ theme.phpversion }} or newer. Check your version in <strong>Tools &gt; Site Health &gt; Info &gt; Server</strong>. If it's lower, change it in your hosting control panel or ask your host to do it. WordPress won't install the theme on an older PHP version.
 </p>
+<p>
+	Plugins set their own minimums, and WordPress won't install one that needs more than your site has. The current <strong>Contact Form 7</strong>, which the demo's contact forms use, needs PHP 8.3 and WordPress 7.1{% if theme.name == "woondershop" %}, and the current <strong>WooCommerce</strong>, which this theme requires, also needs WordPress 7.1{% endif %}. Use PHP 8.3 or newer and the latest WordPress version.
+</p>

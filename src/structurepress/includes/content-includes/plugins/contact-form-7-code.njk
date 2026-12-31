@@ -1,6 +1,6 @@
 <pre>&#x3C;div class=&#x22;row&#x22;&#x3E;
   &#x3C;div class=&#x22;col-12  col-md-6&#x22;&#x3E;
-    [text* name class:form-control placeholder &#x22;Name *&#x22;]
+    [text* your-name class:form-control placeholder &#x22;Name *&#x22;]
   &#x3C;/div&#x3E;
   &#x3C;div class=&#x22;col-12  col-md-6&#x22;&#x3E;
     [text* surname class:form-control placeholder &#x22;Surname *&#x22;]
@@ -8,7 +8,7 @@
 &#x3C;/div&#x3E;
 &#x3C;div class=&#x22;row&#x22;&#x3E;
   &#x3C;div class=&#x22;col-12  col-md-6&#x22;&#x3E;
-    [email* email class:form-control placeholder &#x22;E-mail *&#x22;]
+    [email* your-email class:form-control placeholder &#x22;E-mail *&#x22;]
   &#x3C;/div&#x3E;
   &#x3C;div class=&#x22;col-12  col-md-6&#x22;&#x3E;
     [text service class:form-control placeholder &#x22;Service&#x22;]
@@ -16,8 +16,11 @@
 &#x3C;/div&#x3E;
 &#x3C;div class=&#x22;row&#x22;&#x3E;
   &#x3C;div class=&#x22;col-12&#x22;&#x3E;
-    [textarea your-message class:form-control placeholder &#x22;Your Message *&#x22;]
+    [textarea* your-message class:form-control placeholder &#x22;Your Message *&#x22;]
     &#x3C;div class=&#x22;wpcf7-notice&#x22;&#x3E;All fields with * are obligatory&#x3C;/div&#x3E;
     [submit class:btn class:btn-primary &#x22;SEND MESSAGE&#x22;]
   &#x3C;/div&#x3E;
 &#x3C;/div&#x3E;</pre>
+<p>
+  If you imported the demo form, replace its form code with the code above. Then open the form's <strong>Mail</strong> tab. This form has no subject field, so replace the <strong>Subject</strong> with <code>Website inquiry from [your-name] [surname]</code>. In the <strong>Message body</strong>, replace the line with <code>[your-subject]</code> with <code>Service: [service]</code>. Send yourself a test message and check that the name and email address arrive.
+</p>

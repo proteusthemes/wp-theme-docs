@@ -12,3 +12,13 @@
     [textarea your-message class:form-control placeholder "Message"][submit class:btn class:btn-primary "Send Message"]
   &lt;/div&gt;
 &lt;/div&gt;</pre>
+<p>
+  Then open the form's <strong>Mail</strong> tab and add this to the <strong>Message body</strong>. Contact Form 7 doesn't add it for you, and without it the email you receive leaves these details out:
+</p>
+<pre>Last name: [your-last-name]</pre>
+<p>
+  This form has no subject field, so also replace <code>[your-subject]</code> in the <strong>Subject</strong> with your own text, for example <code>Message from [your-name]</code>, and delete the <code>Subject: [your-subject]</code> line from the <strong>Message body</strong>.
+</p>
+<p>
+  The contact form from the demo import needs the same changes.
+</p>
