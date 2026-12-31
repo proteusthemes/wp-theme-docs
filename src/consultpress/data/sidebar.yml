@@ -28,6 +28,8 @@ items:
       name: Header Widgets
     - link: main-menu
       name: Main Menu
+    - link: menu-button-and-social-icons
+      name: Menu Button and Social Icons
   - link: pages
     name: Pages
     subitems:

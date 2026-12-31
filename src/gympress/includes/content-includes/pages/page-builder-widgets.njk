@@ -31,3 +31,25 @@
 <p>
 	That's it! The subscribe form will be generated automatically (email field and a submit button) and you will be able to collect emails.
 </p>
+
+<h4 id="timetable">Timetable</h4>
+<p>
+	GymPress has no separate timetable widget. The timetable on the demo's About Us page is an HTML table with the class <code>gympress-table</code>, placed in a SiteOrigin Editor widget.
+</p>
+<p>
+	To add one, add a SiteOrigin Editor widget to your page, switch its editor to the <b>Code</b> tab (called <b>Text</b> in older WordPress versions) and paste this table. Then change the times, days and classes, and add a <code>&lt;tr&gt;</code> row for each extra day:
+</p>
+<pre>&lt;table class="gympress-table"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;Services&lt;/th&gt;&lt;th&gt;8:00 - 10:00&lt;/th&gt;&lt;th&gt;14:00 - 17:00&lt;/th&gt;&lt;th&gt;20:00 - 22:00&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;Monday&lt;/td&gt;&lt;td&gt;Swimming course&lt;/td&gt;&lt;td&gt;Spinning class&lt;/td&gt;&lt;td&gt;Body Attack&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Tuesday&lt;/td&gt;&lt;td&gt;Pilates&lt;/td&gt;&lt;td&gt;Nutrition consultations&lt;/td&gt;&lt;td&gt;Karate class&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</pre>
+<p>
+	The time cells in the header row and any links in the table are yellow, and the first column is shown in bold for the day names. The yellow does not follow the primary color in the Customizer. To change it, add this under <b>Appearance &gt; Customize &gt; Additional CSS</b>, with your own color:
+</p>
+<pre>.gympress-table thead th:not(:first-of-type) { background-color: #ffcd08; }
+.gympress-table tbody td a { color: #ffcd08; }</pre>
